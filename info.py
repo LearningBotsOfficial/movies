@@ -18,8 +18,8 @@ API_HASH = environ.get('API_HASH', '6d3442904a75dd51ae064629248f3c9d')
 BOT_TOKEN = environ.get('BOT_TOKEN', '7266139769:AAGh4CqiDKpIGbWvSiyfBLEwrMFCqW5RABE')
 #---------------------------------------------------------------
 #---------------------------------------------------------------
-ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '7093899037').split()]
-USERNAME = environ.get('USERNAME', "https://t.me/Demonxcoder") # ADMIN USERNAME
+ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '8197783689').split()]
+USERNAME = environ.get('USERNAME', "https://t.me/@O0O0O0O0O0O0O0O0OQ0") # ADMIN USERNAME
 LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '-1002304384234'))
 MOVIE_GROUP_LINK = environ.get('MOVIE_GROUP_LINK', 'https://t.me/secretchamber1227')
 CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('CHANNELS', '-1002497005966').split()]
