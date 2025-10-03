@@ -6,7 +6,7 @@ from database.ia_filterdb import Media, unpack_new_file_id
 
 logger = logging.getLogger(__name__)
 
-media_filter = filters.document | filters.video | filters.audio | filters.pdf
+media_filter = filters.document | filters.video | filters.audio 
 
 @Client.on_message(filters.chat(DELETE_CHANNELS) & media_filter)
 async def deletemultiplemedia(bot, message):
@@ -23,4 +23,5 @@ async def deletemultiplemedia(bot, message):
         except Exception as e:
             logger.error(f"Error deleting file {media.file_name} with ID {file_id}: {str(e)}")
             await bot.send_message(LOG_CHANNEL, f"Error deleting file {media.file_name}: {str(e)}")
+
 
