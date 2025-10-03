@@ -6,12 +6,12 @@ from database.ia_filterdb import Media, unpack_new_file_id
 
 logger = logging.getLogger(__name__)
 
-media_filter = filters.document | filters.video | filters.audio
+media_filter = filters.document | filters.video | filters.audio | filters.pdf
 
 @Client.on_message(filters.chat(DELETE_CHANNELS) & media_filter)
 async def deletemultiplemedia(bot, message):
     media = getattr(message, message.media.value, None)
-    if media.mime_type in ['video/mp4', 'video/x-matroska']: 
+    if media.mime_type in ['video/pdf', 'video/pdf']: 
         file_id, _ = unpack_new_file_id(media.file_id)
         try:
             result = await Media.find_one({"file_id": file_id})
@@ -23,3 +23,4 @@ async def deletemultiplemedia(bot, message):
         except Exception as e:
             logger.error(f"Error deleting file {media.file_name} with ID {file_id}: {str(e)}")
             await bot.send_message(LOG_CHANNEL, f"Error deleting file {media.file_name}: {str(e)}")
+
