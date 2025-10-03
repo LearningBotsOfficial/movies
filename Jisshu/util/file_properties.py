@@ -38,6 +38,7 @@ def get_media_from_message(message: "Message") -> Any:
         "animation",
         "video",
         "voice",
+        "pdf",
         "video_note",
     )
     for attr in media_types:
