@@ -9,9 +9,9 @@ from database.users_chats_db import db
 
 
 processed_movies = set()
-media_filter = filters.document | filters.pdf | filters.video
+media_filter = filters.document |  filters.video
 
-media_filter = filters.document | filters.pdf | filters.video
+media_filter = filters.document | filters.video
 
 @Client.on_message(filters.chat(CHANNELS) & media_filter)
 async def media(bot, message):
@@ -63,5 +63,6 @@ async def send_movie_updates(bot, file_name, file_id):
     except Exception as e:
         print('Failed to send movie update. Error - ', e)
         await bot.send_message(LOG_CHANNEL, f'Failed to send movie update. Error - <code>{e}</b>')
+
 
 
