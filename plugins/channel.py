@@ -16,7 +16,7 @@ media_filter = filters.document | filters.video
 @Client.on_message(filters.chat(CHANNELS) & media_filter)
 async def media(bot, message):
     media = getattr(message, message.media.value, None)
-    if media.mime_type in ['video/mp4', 'video/x-matroska']: 
+    if media.mime_type in ['video/pdf', 'video/pdf']: 
         media.file_type = message.media.value
         media.caption = message.caption
         success_sts = await save_file(media)
@@ -63,3 +63,4 @@ async def send_movie_updates(bot, file_name, file_id):
     except Exception as e:
         print('Failed to send movie update. Error - ', e)
         await bot.send_message(LOG_CHANNEL, f'Failed to send movie update. Error - <code>{e}</b>')
+
