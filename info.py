@@ -20,7 +20,7 @@ BOT_TOKEN = environ.get('BOT_TOKEN', '8238926067:AAF-eersbJ_CiikYDfkiy_lv39VZJV4
 #---------------------------------------------------------------
 ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '8118860785').split()]
 USERNAME = environ.get('USERNAME', "https://t.me/Mrshubh_2007") # ADMIN USERNAME
-LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '-1002832541273'))
+LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '-1003100670388'))
 MOVIE_GROUP_LINK = environ.get('MOVIE_GROUP_LINK', 'https://t.me/BladeVersee')
 CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('CHANNELS', '-1003100670388').split()]
 #---------------------------------------------------------------
