@@ -115,14 +115,14 @@ async def index_files_to_db(lst_msg_id, chat, msg, bot, skip):
                 elif not message.media:
                     no_media += 1
                     continue
-                elif message.media not in [enums.MessageMediaType.VIDEO, enums.MessageMediaType.pdf]:
+                elif message.media not in [enums.MessageMediaType.VIDEO, enums.MessageMediaType.Document]:
                     unsupported += 1
                     continue
                 media = getattr(message, message.media.value, None)
                 if not media:
                     unsupported += 1
                     continue
-                elif media.mime_type not in ['video/mp4', 'video/pdf']:
+                elif media.mime_type not in ['video/mp4', 'video/x-matroska']:
                     unsupported += 1
                     continue
                 media.caption = message.caption
