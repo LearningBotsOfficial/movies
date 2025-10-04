@@ -15,7 +15,7 @@ def is_enabled(value, default):
 SESSION = environ.get('SESSION', 'Media_search')
 API_ID = int(environ.get('API_ID', '21071473'))
 API_HASH = environ.get('API_HASH', '4f875f435de1356baae171ff77a63f10')
-BOT_TOKEN = environ.get('BOT_TOKEN', '8238926067:AAF-eersbJ_CiikYDfkiy_lv39VZJV4q7Xk')
+BOT_TOKEN = environ.get('BOT_TOKEN', '8049470323:AAETgoEalQc8WlChQKNaGbu0OII-RbSnF90')
 #---------------------------------------------------------------
 #---------------------------------------------------------------
 ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '8118860785').split()]
