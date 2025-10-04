@@ -262,7 +262,7 @@ User - {}"""
  
 ⛽️ ᴄʜᴇᴄᴋ ʏᴏᴜʀ ᴀᴄᴛɪᴠᴇ ᴘʟᴀɴ: /myplan
 
-🏷️ <a href='https://t.me/Mrshubh'>𝗧𝗼 𝗯𝘂𝘆 𝗰𝘂𝘀𝘁𝗼𝗺 𝗽𝗹𝗮𝗻𝘀</a>
+🏷️ <a href='https://t.me/Mrshubh_2007'>𝗧𝗼 𝗯𝘂𝘆 𝗰𝘂𝘀𝘁𝗼𝗺 𝗽𝗹𝗮𝗻𝘀</a>
 
 ‼️ ᴍᴜsᴛ sᴇɴᴅ sᴄʀᴇᴇɴsʜᴏᴛ ᴀғᴛᴇʀ ᴘᴀʏᴍᴇɴᴛ.
 ‼️ ɢɪᴠᴇ ᴜꜱ ꜱᴏᴍᴇᴛɪᴍᴇ ᴛᴏ ᴀᴅᴅ ʏᴏᴜ ɪɴ ᴘʀᴇᴍɪᴜᴍ ʟɪꜱᴛ.
@@ -365,4 +365,5 @@ developer : Mr.Shubh
 ʙʏ /details ᴄᴏᴍᴍᴀɴᴅ
 </blockquote>
 Iғ ʏᴏᴜ ʜᴀᴠᴇ ᴀɴʏ ᴅᴏᴜʙᴛs ᴘʟᴇᴀsᴇ <a href="https://t.me/Mrshubh_2007">ᴄᴏɴᴛᴀᴄᴛ</a> ᴍʏ <a href="https://t.me/Mrshubh_2007">ᴀᴅᴍɪɴ</a></b>"""
+
 
